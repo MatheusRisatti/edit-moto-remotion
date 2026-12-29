@@ -1,0 +1,28 @@
+# Dependencies & build caches
+node_modules/
+.remotion/
+out/
+*.log
+
+# Local media assets (videos, photos, audio) — kept locally, never pushed to GitHub
+assets/*.mp4
+assets/*.MP4
+assets/*.mov
+assets/*.MOV
+assets/*.webm
+assets/*.mkv
+assets/*.jpg
+assets/*.JPG
+assets/*.jpeg
+assets/*.JPEG
+assets/*.png
+assets/*.PNG
+assets/*.webp
+assets/*.mp3
+assets/*.wav
+assets/*.m4a
+assets/*.aac
+assets/*.ogg
+
+# Generated local asset manifest
+src/data/assets-manifest.json
